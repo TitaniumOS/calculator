@@ -8,7 +8,7 @@
 
 #include <algorithm>
 
-using namespace cutefish::ui;
+using namespace titanium::ui;
 
 ExpressionField::ExpressionField()
     : m_clip(addChild<View>())

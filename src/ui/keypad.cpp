@@ -14,7 +14,7 @@
 #include <algorithm>
 #include <cmath>
 
-using namespace cutefish::ui;
+using namespace titanium::ui;
 
 static constexpr int kColumns = 4;
 static constexpr int kRows = 5;
